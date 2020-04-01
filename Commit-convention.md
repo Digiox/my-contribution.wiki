@@ -1,4 +1,8 @@
 # Our commit convention
+Every commits must have his openend issue !
+
+[Let's see this documentation](https://github.com/Digiox/my-contribution/wiki/Issues-conventions) to learn more about our Issues conventions !
+
 Our commit convention is based on a french tutorial from [this blog](https://blog.stack-labs.com/code/devops_conventional_changelog/)
 
 **All our commit must respect this pattern as best as possible:**
@@ -43,7 +47,7 @@ The scope field is used to specify on which element we interacted, it can be a f
 The subject field is the title of your commit, it is a short description of the commit
 
 ### What is the `<body>` field ?
-The body field is the description of your commit, it is gonna be the detailed explanation or some instructions relative to your commit
+The body field is the description of your commit, it is going to be the detailed explanation or some instructions relative to your commit
 
 ### What is the `<footer>` field ?
 The footer field is used to link other commits or in the most cases, an issue.
